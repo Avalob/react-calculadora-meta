@@ -21,7 +21,7 @@
     "predeploy": "npm run build",
     "deploy": "gh-pages -d build"
   },
-  "homepage": "https://<TU_USUARIO>.github.io/<NOMBRE_REPO>",
+  "homepage": "https://Avalob.github.io/react-calculadora-meta",
   "eslintConfig": {
     "extends": [
       "react-app",
